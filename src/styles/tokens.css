@@ -1,0 +1,95 @@
+/* Centralized Design Tokens — Cooperative Financial Management Showcase
+ * Palette strictly enforces zero green hues, flat enterprise surfaces, and WCAG 2.2 AA contrast.
+ */
+:root {
+  /* Core brand & structural tokens */
+  --color-primary: #24364b;
+  --color-primary-hover: #1b2a3b;
+  --color-primary-active: #14202e;
+  --color-primary-subtle: #edf1f6;
+  --color-primary-border: #c5d1df;
+  --color-on-primary: #ffffff;
+
+  /* Surfaces & canvas */
+  --color-bg: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f3f4f6;
+  --color-surface-hover: #f0f2f5;
+  --color-surface-active: #e8edf3;
+
+  /* Typography ink */
+  --color-text-primary: #20252b;
+  --color-text-secondary: #596375;
+  --color-text-muted: #667085;
+
+  /* Hairlines & borders */
+  --color-border: #e2e5e9;
+  --color-border-strong: #c9cfd7;
+
+  /* Semantic status tokens (zero green; accessible ink + tint pairs) */
+  --color-pending: #b7791f;
+  --color-pending-ink: #85550f;
+  --color-pending-bg: #fbf6ec;
+  --color-pending-border: #e7d1a4;
+
+  --color-overdue: #b54747;
+  --color-overdue-ink: #992f2f;
+  --color-overdue-bg: #fcf2f2;
+  --color-overdue-border: #e8c0c0;
+
+  --color-completed: #315e91;
+  --color-completed-ink: #244a75;
+  --color-completed-bg: #eef4fa;
+  --color-completed-border: #c0d4ea;
+
+  --color-neutral-ink: #475467;
+  --color-neutral-bg: #f2f4f7;
+  --color-neutral-border: #d8dde4;
+
+  /* Focus ring */
+  --focus-ring-color: #24364b;
+  --focus-ring-offset: 2px;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-md: 0.9375rem;    /* 15px */
+  --text-lg: 1.0625rem;    /* 17px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+
+  --leading-tight: 1.25;
+  --leading-snug: 1.38;
+  --leading-normal: 1.5;
+
+  /* Spacing scale (4px increments) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Radii — restrained enterprise geometry */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Shell dimensions */
+  --sidebar-width: 248px;
+  --topbar-height: 56px;
+  --demo-strip-height: 32px;
+  --content-max-width: 1480px;
+
+  /* Minimal functional border elevation only (no decorative shadows) */
+  --elevation-overlay: 0 4px 16px rgba(32, 37, 43, 0.14);
+
+  /* Motion */
+  --transition-fast: 120ms ease;
+  --transition-base: 180ms ease;
+}
